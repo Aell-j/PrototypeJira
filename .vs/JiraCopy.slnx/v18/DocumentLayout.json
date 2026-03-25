@@ -1,0 +1,300 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{82317697-A473-7F08-D283-5D1886026F31}|JiraCopy\\JiraCopy.csproj|\\\\psf\\home\\desktop\\academy_top\\jira\\jiracopy\\jiracopy\\repositories\\accountrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82317697-A473-7F08-D283-5D1886026F31}|JiraCopy\\JiraCopy.csproj|\\\\psf\\home\\desktop\\academy_top\\jira\\jiracopy\\jiracopy\\repositories\\tagrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82317697-A473-7F08-D283-5D1886026F31}|JiraCopy\\JiraCopy.csproj|\\\\psf\\home\\desktop\\academy_top\\jira\\jiracopy\\jiracopy\\repositories\\taskrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82317697-A473-7F08-D283-5D1886026F31}|JiraCopy\\JiraCopy.csproj|\\\\psf\\home\\desktop\\academy_top\\jira\\jiracopy\\jiracopy\\repositories\\taskcommentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82317697-A473-7F08-D283-5D1886026F31}|JiraCopy\\JiraCopy.csproj|\\\\psf\\home\\desktop\\academy_top\\jira\\jiracopy\\jiracopy\\repositories\\statuserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82317697-A473-7F08-D283-5D1886026F31}|JiraCopy\\JiraCopy.csproj|\\\\psf\\home\\desktop\\academy_top\\jira\\jiracopy\\jiracopy\\data\\database.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82317697-A473-7F08-D283-5D1886026F31}|JiraCopy\\JiraCopy.csproj|\\\\psf\\home\\desktop\\academy_top\\jira\\jiracopy\\jiracopy\\models\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82317697-A473-7F08-D283-5D1886026F31}|JiraCopy\\JiraCopy.csproj|\\\\psf\\home\\desktop\\academy_top\\jira\\jiracopy\\jiracopy\\models\\taskstatushistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82317697-A473-7F08-D283-5D1886026F31}|JiraCopy\\JiraCopy.csproj|\\\\psf\\home\\desktop\\academy_top\\jira\\jiracopy\\jiracopy\\models\\taskcomment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82317697-A473-7F08-D283-5D1886026F31}|JiraCopy\\JiraCopy.csproj|\\\\psf\\home\\desktop\\academy_top\\jira\\jiracopy\\jiracopy\\models\\statuse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82317697-A473-7F08-D283-5D1886026F31}|JiraCopy\\JiraCopy.csproj|\\\\psf\\home\\desktop\\academy_top\\jira\\jiracopy\\jiracopy\\models\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82317697-A473-7F08-D283-5D1886026F31}|JiraCopy\\JiraCopy.csproj|\\\\psf\\home\\desktop\\academy_top\\jira\\jiracopy\\jiracopy\\models\\teammember.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82317697-A473-7F08-D283-5D1886026F31}|JiraCopy\\JiraCopy.csproj|\\\\psf\\home\\desktop\\academy_top\\jira\\jiracopy\\jiracopy\\models\\tasktag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82317697-A473-7F08-D283-5D1886026F31}|JiraCopy\\JiraCopy.csproj|\\\\psf\\home\\desktop\\academy_top\\jira\\jiracopy\\jiracopy\\models\\tag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82317697-A473-7F08-D283-5D1886026F31}|JiraCopy\\JiraCopy.csproj|\\\\psf\\home\\desktop\\academy_top\\jira\\jiracopy\\jiracopy\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82317697-A473-7F08-D283-5D1886026F31}|JiraCopy\\JiraCopy.csproj|\\\\psf\\home\\desktop\\academy_top\\jira\\jiracopy\\jiracopy\\models\\taskdeadlinehistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82317697-A473-7F08-D283-5D1886026F31}|JiraCopy\\JiraCopy.csproj|\\\\psf\\home\\desktop\\academy_top\\jira\\jiracopy\\jiracopy\\jiracopy.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82317697-A473-7F08-D283-5D1886026F31}|JiraCopy\\JiraCopy.csproj|\\\\psf\\home\\desktop\\academy_top\\jira\\jiracopy\\jiracopy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TaskCommentRepository.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Repositories\\TaskCommentRepository.cs",
+              "RelativeDocumentMoniker": "JiraCopy\\Repositories\\TaskCommentRepository.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Repositories\\TaskCommentRepository.cs",
+              "RelativeToolTip": "JiraCopy\\Repositories\\TaskCommentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:41:53.763Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskRepository.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Repositories\\TaskRepository.cs",
+              "RelativeDocumentMoniker": "JiraCopy\\Repositories\\TaskRepository.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Repositories\\TaskRepository.cs",
+              "RelativeToolTip": "JiraCopy\\Repositories\\TaskRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:41:35.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TagRepository.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Repositories\\TagRepository.cs",
+              "RelativeDocumentMoniker": "JiraCopy\\Repositories\\TagRepository.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Repositories\\TagRepository.cs",
+              "RelativeToolTip": "JiraCopy\\Repositories\\TagRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:41:18.146Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountRepository.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Repositories\\AccountRepository.cs",
+              "RelativeDocumentMoniker": "JiraCopy\\Repositories\\AccountRepository.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Repositories\\AccountRepository.cs",
+              "RelativeToolTip": "JiraCopy\\Repositories\\AccountRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T04:45:28.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StatuseRepository.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Repositories\\StatuseRepository.cs",
+              "RelativeDocumentMoniker": "JiraCopy\\Repositories\\StatuseRepository.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Repositories\\StatuseRepository.cs",
+              "RelativeToolTip": "JiraCopy\\Repositories\\StatuseRepository.cs",
+              "ViewState": "AgIAAAAAAABINDMzM3MvwAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T17:41:05.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DataBase.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Data\\DataBase.cs",
+              "RelativeDocumentMoniker": "JiraCopy\\Data\\DataBase.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Data\\DataBase.cs",
+              "RelativeToolTip": "JiraCopy\\Data\\DataBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA6vRsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T11:08:31.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TaskStatusHistory.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Models\\TaskStatusHistory.cs",
+              "RelativeDocumentMoniker": "JiraCopy\\Models\\TaskStatusHistory.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Models\\TaskStatusHistory.cs",
+              "RelativeToolTip": "JiraCopy\\Models\\TaskStatusHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T04:39:54.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Account.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Models\\Account.cs",
+              "RelativeDocumentMoniker": "JiraCopy\\Models\\Account.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Models\\Account.cs",
+              "RelativeToolTip": "JiraCopy\\Models\\Account.cs",
+              "ViewState": "AgIAACIAAABAZmZmZqYxwDIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T04:39:53.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TaskComment.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Models\\TaskComment.cs",
+              "RelativeDocumentMoniker": "JiraCopy\\Models\\TaskComment.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Models\\TaskComment.cs",
+              "RelativeToolTip": "JiraCopy\\Models\\TaskComment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T04:39:54.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Statuse.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Models\\Statuse.cs",
+              "RelativeDocumentMoniker": "JiraCopy\\Models\\Statuse.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Models\\Statuse.cs",
+              "RelativeToolTip": "JiraCopy\\Models\\Statuse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T04:39:54.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Team.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Models\\Team.cs",
+              "RelativeDocumentMoniker": "JiraCopy\\Models\\Team.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Models\\Team.cs",
+              "RelativeToolTip": "JiraCopy\\Models\\Team.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T04:39:54.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TeamMember.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Models\\TeamMember.cs",
+              "RelativeDocumentMoniker": "JiraCopy\\Models\\TeamMember.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Models\\TeamMember.cs",
+              "RelativeToolTip": "JiraCopy\\Models\\TeamMember.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T04:39:54.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TaskTag.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Models\\TaskTag.cs",
+              "RelativeDocumentMoniker": "JiraCopy\\Models\\TaskTag.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Models\\TaskTag.cs",
+              "RelativeToolTip": "JiraCopy\\Models\\TaskTag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T04:39:54.857Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Tag.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Models\\Tag.cs",
+              "RelativeDocumentMoniker": "JiraCopy\\Models\\Tag.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Models\\Tag.cs",
+              "RelativeToolTip": "JiraCopy\\Models\\Tag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T04:39:54.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Task.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Models\\Task.cs",
+              "RelativeDocumentMoniker": "JiraCopy\\Models\\Task.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Models\\Task.cs",
+              "RelativeToolTip": "JiraCopy\\Models\\Task.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T04:39:54.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TaskDeadlineHistory.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Models\\TaskDeadlineHistory.cs",
+              "RelativeDocumentMoniker": "JiraCopy\\Models\\TaskDeadlineHistory.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Models\\TaskDeadlineHistory.cs",
+              "RelativeToolTip": "JiraCopy\\Models\\TaskDeadlineHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T04:39:54.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "JiraCopy.csproj",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\JiraCopy.csproj",
+              "RelativeDocumentMoniker": "JiraCopy\\JiraCopy.csproj",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\JiraCopy.csproj",
+              "RelativeToolTip": "JiraCopy\\JiraCopy.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-24T04:39:52.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Program.cs",
+              "DocumentMoniker": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Program.cs",
+              "RelativeDocumentMoniker": "JiraCopy\\Program.cs",
+              "ToolTip": "\\\\psf\\Home\\Desktop\\Academy_top\\Jira\\JiraCopy\\JiraCopy\\Program.cs",
+              "RelativeToolTip": "JiraCopy\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T13:49:46.605Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
